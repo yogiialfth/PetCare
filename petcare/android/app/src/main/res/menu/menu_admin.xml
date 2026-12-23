@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_dash" android:icon="@drawable/ic_home" android:title="Dashboard" />
+    <item android:id="@+id/nav_a_res" android:icon="@drawable/ic_calendar" android:title="Reservasi" />
+    <item android:id="@+id/nav_a_svc" android:icon="@drawable/ic_list" android:title="Layanan" />
+    <item android:id="@+id/nav_a_cus" android:icon="@drawable/ic_person" android:title="Pelanggan" />
+    <item android:id="@+id/nav_a_jad" android:icon="@drawable/ic_paw" android:title="Jadwal" />
+</menu>

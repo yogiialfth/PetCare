@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+            android:text="Reservasi" android:textColor="@color/ink" android:textSize="24sp" android:textStyle="bold" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Nama pemilik hewan">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etPemilik"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="Jenis hewan" android:textColor="@color/muted" android:textSize="12sp" />
+        <RadioGroup android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/rbKucing" android:layout_width="wrap_content" android:layout_height="48dp"
+                android:checked="true" android:text="Kucing" />
+            <RadioButton android:id="@+id/rbAnjing" android:layout_width="wrap_content" android:layout_height="48dp"
+                android:layout_marginStart="24dp" android:text="Anjing" />
+        </RadioGroup>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Nama hewan">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHewan"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPersonName" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Tanggal mulai (ketuk untuk memilih)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etMulai"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:focusable="false" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Tanggal selesai (ketuk untuk memilih)">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etSelesai"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:focusable="false" android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:text="Pilihan layanan" android:textColor="@color/muted" android:textSize="12sp" />
+        <Spinner android:id="@+id/spLayanan" android:layout_width="match_parent" android:layout_height="52dp" />
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Catatan tambahan">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/etCatatan"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" android:minLines="2" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginVertical="16dp" android:orientation="horizontal">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Estimasi biaya" android:textColor="@color/muted" />
+            <TextView android:id="@+id/tvTotal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="-" android:textColor="@color/ink" android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnKonfirmasi"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:text="Konfirmasi Reservasi" android:textStyle="bold" app:cornerRadius="14dp" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/sage" android:gravity="center" android:orientation="vertical" android:padding="40dp">
+
+    <ImageView
+        android:layout_width="96dp" android:layout_height="96dp"
+        android:background="@drawable/bg_round" android:padding="24dp"
+        android:src="@drawable/ic_paw" android:contentDescription="Logo PetCare" />
+
+    <TextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="20dp" android:text="PetCare"
+        android:textColor="@color/cream" android:textSize="36sp" android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center"
+        android:text="Penitipan dan perawatan hewan, tenang dan terpercaya."
+        android:textColor="@color/cream" android:textSize="15sp" />
+</LinearLayout>

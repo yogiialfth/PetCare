@@ -1,0 +1,9 @@
+<resources>
+    <color name="sage">#4F6B54</color>
+    <color name="sage_light">#DCE7DB</color>
+    <color name="cream">#FBF7EE</color>
+    <color name="cream_dark">#EADFC6</color>
+    <color name="ink">#26382A</color>
+    <color name="muted">#5F6D60</color>
+    <color name="white">#FFFFFF</color>
+</resources>
